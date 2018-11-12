@@ -7,3 +7,13 @@
 
 ➌如有相关无法使用等情况，请和我取得联系！谢谢
 QQ:310972602
+
+注：以下網站非本群所有
+
+逗比根據地：https：//doub.io/sszhfx/
+
+翻個牆網：https：//fangeqiang.com/408.html
+
+我愛SSR：http：//www.52ssr.net/
+
+訂閱地址：https：//raw.githubusercontent.com/ImLaoD/sub/master/ssrshare.com
