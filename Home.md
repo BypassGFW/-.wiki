@@ -1,4 +1,5 @@
-【ssr分享】
+ssr://MTA0LjE5NC4yMDYuMTk6MzY1ODphdXRoX3NoYTFfdjQ6eGNoYWNoYTIwOmh0dHBfcG9zdDpOVGMxT1RNMU1ESXhSMFpYLz9vYmZzcGFyYW09JnJlbWFya3M9NVktcTZLNjQ1YmVlNWE2WTVwUy01NEdyNTc2ayZncm91cD1VVkh2dkpybnZxUTFOelU1TXpVd01qRQ
+
 [只许州官放火群]：QQ群号：575935021
 
 ➊本群长期提供免费ssr,vpn,ss，v2ray账号，不限速无规定时间限制！
