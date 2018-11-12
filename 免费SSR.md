@@ -7,3 +7,7 @@ ssr://MTA0LjE5NC4yMDYuMTk6MzY1ODphdXRoX3NoYTFfdjQ6eGNoYWNoYTIwOmh0dHBfcG9zdDpOVG
 逗比根据地：https://doub.io/sszhfx/
 
 翻个墙网：https://fangeqiang.com/408.html
+
+我爱SSR:http://www.52ssr.net/
+
+订阅地址：https://raw.githubusercontent.com/ImLaoD/sub/master/ssrshare.com
