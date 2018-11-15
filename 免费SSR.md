@@ -1,5 +1,5 @@
 -----------------------------------------------------
-欢迎大家加入，共同分享 QQ群号：575935021 本群节点长期更新
+欢迎大家加入，州官放火群 QQ群：575935021 本群节点长期更新
 ------------------------------------------------------
 以下为其他网站账号↓
 ssr://OTUuMjE2LjE1NS4yMTA6NDIyNTE6YXV0aF9hZXMxMjhfc2hhMTpjaGFjaGEyMDpwbGFpbjpabUZ1WjJWeGFXRnVaeTVqYjIwLz9vYmZzcGFyYW09JnJlbWFya3M9VTBFdE1URXhOQzNvaXF6bGhiQXQ2TFNtNVktMzVhNmE1cGUyNXB1MDVwYXdJR2gwZEhCek9pOHZabUZ1WjJWeGFXRnVaeTVqYjIw
