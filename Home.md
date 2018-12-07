@@ -13,6 +13,7 @@ QQ:310972602
 
 注：以下網站非本群所有
 
+https://www.ssrtool.com/tool/free_ssr
 
 翻個牆網：https：//fangeqiang.com/408.html
 
