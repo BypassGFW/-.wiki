@@ -13,7 +13,6 @@ QQ:310972602
 
 注：以下網站非本群所有
 
-逗比根據地：https：//doub.io/sszhfx/
 
 翻個牆網：https：//fangeqiang.com/408.html
 
