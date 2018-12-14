@@ -1,5 +1,5 @@
 -----------------------------------------------------
-欢迎大家加入网络软件交流群 QQ群：575935021 本群节点长期更新
+欢迎大家加入网络技术交流群 QQ群：575935021 本群节点长期更新
 ------------------------------------------------------
 免费SS-SSR账号↓
 ssr://MTU5LjY5LjEuMTI0OjIzMzI0OmF1dGhfYWVzMTI4X3NoYTE6Y2hhY2hhMjA6cGxhaW46Wm1GdVoyVnhhV0Z1Wnk1amIyMC8_b2Jmc3BhcmFtPSZyZW1hcmtzPVUwSXRNVEl3T0MzbHZyZmxtNzB0NkxTbTVZLTM1YTZhNXBlMjVwdTA1cGF3SUdoMGRIQnpPaTh2Wm1GdVoyVnhhV0Z1Wnk1amIyMA
