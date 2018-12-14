@@ -18,4 +18,16 @@ QQ:310972602
 翻個牆網：https：//fangeqiang.com/408.html
 
 免费翻墙网：http://freefq.com/ss/
+【客户端地址】
+shadowsocksr-win:https://github.com/shadowsocksrr/shadowsocksr-csharp/releases
+
+shadowsocksr-android：https://github.com/shadowsocksrr/shadowsocksr-android/releases
+
+shadowsocks-win：https://github.com/shadowsocks/shadowsocks-windows/releases
+
+shadowsocks-android： https://github.com/shadowsocks/shadowsocks-android/releases
+
+V2ray 客户端官方地址:https://www.v2ray.com/chapter_00/install.html
+
+
 
