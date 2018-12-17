@@ -17,7 +17,7 @@ QQ:310972602
 
 翻個牆網：https：//fangeqiang.com/408.html
 
-免费翻墙网：http://freefq.com/ss/
+我爱酸酸乳：http://52ssr.cn/
 
 
 【客户端地址】
