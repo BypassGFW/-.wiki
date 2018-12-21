@@ -21,7 +21,7 @@ QQ:310972602
 
 ShadowSocks帐号/ssr订阅:http://ss.pythonic.life/
 
-【客户端地址】
+【电脑安卓客户端】
 
 shadowsocksr-win:https://github.com/shadowsocksrr/shadowsocksr-csharp/releases
 
