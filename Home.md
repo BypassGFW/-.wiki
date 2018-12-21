@@ -11,7 +11,7 @@ QQ:310972602
 免费ssr账号见第二页
 
 
-注：以下網站非本群所有
+【节点账号网站】
 
 小工具：https://www.ssrtool.com/tool/free_ssr
 
@@ -19,6 +19,7 @@ QQ:310972602
 
 我爱酸酸乳：http://52ssr.cn/
 
+ShadowSocks帐号/ssr订阅:http://ss.pythonic.life/
 
 【客户端地址】
 
