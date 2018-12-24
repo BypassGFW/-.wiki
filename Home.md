@@ -32,7 +32,7 @@ shadowsocks-win：https://github.com/shadowsocks/shadowsocks-windows/releases
 
 shadowsocks-android： https://github.com/shadowsocks/shadowsocks-android/releases
 
-V2ray 客户端官方地址:https://www.v2ray.com/chapter_00/install.html
+V2ray 官方地址:https://www.v2ray.com/chapter_00/install.html
 
 
 
