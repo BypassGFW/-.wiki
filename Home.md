@@ -20,6 +20,8 @@ QQ:310972602
 
 我爱酸酸乳：http://52ssr.cn/
 
+免费V账号:https://free-ss.site/
+
 ShadowSocks帐号/ssr订阅:http://ss.pythonic.life/
 
 【电脑安卓客户端】
