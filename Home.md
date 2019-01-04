@@ -14,7 +14,7 @@ QQ:310972602
 
 【节点账号网站】
 
-小工具：https://www.ssrtool.com/tool/free_ssr
+小工具：https://www.ssrtool.com/
 
 翻個牆網：https：//fangeqiang.com/408.html
 
