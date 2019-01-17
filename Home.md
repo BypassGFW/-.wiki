@@ -16,8 +16,6 @@ QQ:310972602
 
 小工具：https://www.ssrtool.com/
 
-翻個牆網：https：//fangeqiang.com/408.html
-
 我爱酸酸乳：http://52ssr.cn/
 
 免费V账号:https://free-ss.site/
