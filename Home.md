@@ -5,7 +5,7 @@
 
 ➋在使用节点过程中，可以捐款支持本群，随后我会为大家开通分流节点，免费提供大家使用。
 
-➌如有相关无法使用等情况，请和我取得联系！谢谢
+➌如有相关无法使用等情况，请与我取得联系解决！谢谢
 
 QQ:310972602
 
@@ -14,13 +14,15 @@ QQ:310972602
 
 【节点账号网站】
 
+ishadowx：https://c.ishadowx.net/
+
 小工具：https://www.ssrtool.com/
 
 我爱酸酸乳：http://52ssr.cn/
 
 免费V账号:https://free-ss.site/
 
-ShadowSocks帐号/ssr订阅:http://ss.pythonic.life/
+ssr订阅:http://ss.pythonic.life/
 
 【电脑/安卓/客户端总汇】
 
