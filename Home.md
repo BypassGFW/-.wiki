@@ -26,11 +26,11 @@ ssr订阅:http://ss.pythonic.life/
 
 【电脑/安卓/客户端总汇】
 
-shadowsocksr-win:https://github.com/shadowsocksrr/shadowsocksr-csharp/releases
+shadowsocksr-Windows:https://github.com/shadowsocksrr/shadowsocksr-csharp/releases
 
 shadowsocksr-android：https://github.com/shadowsocksrr/shadowsocksr-android/releases
 
-shadowsocks-win：https://github.com/shadowsocks/shadowsocks-windows/releases
+shadowsocks-Windows：https://github.com/shadowsocks/shadowsocks-windows/releases
 
 shadowsocks-android： https://github.com/shadowsocks/shadowsocks-android/releases
 
