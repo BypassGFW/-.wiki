@@ -41,3 +41,4 @@ root用户登录，运行以下命令：
 ./shadowsocks-all.sh uninstall
 
 
+注：以上脚本为转发脚本！
