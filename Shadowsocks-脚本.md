@@ -31,8 +31,6 @@ Your QR Code: (For Shadowsocks Windows, OSX, Android and iOS clients)
 Your QR Code has been saved as a PNG file path:
  your_path.png
 
-Welcome to visit:https://teddysun.com/486.html
-Enjoy it!
 
 [卸载方法]
 
