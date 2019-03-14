@@ -38,7 +38,7 @@ Enjoy it!
 
 若已安装多个版本，则卸载时也需多次运行（每次卸载一种）
 
-使用root用户登录，运行以下命令：
+root用户登录，运行以下命令：
 
 ./shadowsocks-all.sh uninstall
 
