@@ -16,7 +16,7 @@ QQ:310972602
 
 【节点账号网站】
 
-https://lncn.org/（此站不用翻墙速度快）
+https://lncn.org/    此站不用翻墙速度快
 
 ishadowx：https://c.ishadowx.net/
 
