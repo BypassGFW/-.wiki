@@ -28,6 +28,7 @@ ishadowx：https://c.ishadowx.net/
 
 SSR小工具：https://www.eruo.ml/
 
+蓝灯：https://github.com/getlantern/download
 【电脑/安卓/客户端总汇】
 
 shadowsocksr-Windows:https://github.com/shadowsocksrr/shadowsocksr-csharp/releases
