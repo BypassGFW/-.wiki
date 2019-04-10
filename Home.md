@@ -24,7 +24,7 @@ ishadowx：https://c.ishadowx.net/
 
 免费V账号:https://free-ss.site/
 
-ssr订阅:http://ss.pythonic.life/
+SSR小工具：https://www.eruo.ml/
 
 【电脑/安卓/客户端总汇】
 
