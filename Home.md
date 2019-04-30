@@ -16,7 +16,9 @@ QQ:310972602
 
 【节点账号网站】
 
-https://lncn.org/
+速度快：https://lncn.org/
+
+ishadowx：https://d.ishadowx.com/
 
 科学上网：https://www.wuwweb.com/
 
