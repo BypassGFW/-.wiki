@@ -26,7 +26,11 @@ https://lncn.org/
 
 免费V账号:https://free-ss.site/
 
+ssr上网账号2：https://free-ss.ooo/
+
 SSR小工具：https://www.eruo.ml/
+
+v2ray账号：https://connect.freev2ray.org/
 
 蓝灯：https://github.com/getlantern/download
 
