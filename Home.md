@@ -18,7 +18,7 @@ QQ:310972602
 
 https://lncn.org/
 
-ishadowx：https://c.ishadowx.net/
+科学上网：https://www.wuwweb.com/
 
 小工具：https://www.ssrtool.com/
 
