@@ -23,6 +23,8 @@ ishadowx：https://d.ishadowx.com/
 
 科学上网：https://www.wuwweb.com/
 
+ssr订阅及分享：http://ss.pythonic.life/
+
 小工具：https://www.ssrtool.com/
 
 我爱酸酸乳：http://52ssr.cn/
