@@ -29,8 +29,6 @@ ssr订阅及分享：http://ss.pythonic.life/
 
 免费V账号:https://free-ss.site/
 
-ssr上网账号2：https://free-ss.ooo/
-
 v2ray账号：https://connect.freev2ray.org/
 
 蓝灯：https://github.com/getlantern/download
