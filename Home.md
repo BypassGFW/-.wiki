@@ -31,8 +31,6 @@ ssr订阅及分享：http://ss.pythonic.life/
 
 ssr上网账号2：https://free-ss.ooo/
 
-SSR小工具：https://www.eruo.ml/
-
 v2ray账号：https://connect.freev2ray.org/
 
 蓝灯：https://github.com/getlantern/download
