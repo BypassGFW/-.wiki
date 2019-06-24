@@ -27,8 +27,6 @@ ssr订阅及分享：http://ss.pythonic.life/
 
 小工具：https://www.ssrtool.com/
 
-我爱酸酸乳：http://52ssr.cn/
-
 免费V账号:https://free-ss.site/
 
 ssr上网账号2：https://free-ss.ooo/
