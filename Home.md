@@ -23,6 +23,8 @@ ishadowx：https://d.ishadowx.com/
 
 科学上网：https://www.wuwweb.com/
 
+免费SS://www.youneed.win/free-ss
+
 ssr订阅及分享：http://ss.pythonic.life/
 
 小工具：https://www.ssrtool.com/
@@ -32,6 +34,8 @@ ssr订阅及分享：http://ss.pythonic.life/
 v2ray账号：https://connect.freev2ray.org/
 
 蓝灯：https://github.com/getlantern/download
+
+【注】：以上分享地址为转发
 
 
 【电脑/安卓/客户端总汇】
