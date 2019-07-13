@@ -19,10 +19,6 @@ QQ:310972602
 
 速度快：https://lncn.org/
 
-ishadowx：https://d.ishadowx.com/
-
-科学上网：https://www.wuwweb.com/
-
 免费SS:https://www.youneed.win/free-ss
 
 ssr订阅及分享：http://ss.pythonic.life/
